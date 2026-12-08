@@ -1,0 +1,11 @@
+node_modules/
+apps/desktop/out/
+apps/worker/dist/
+.wrangler/
+.dev.vars*
+!.dev.vars.example
+.env.local
+.env.*.local
+.assist.env
+coverage/
+*.tsbuildinfo

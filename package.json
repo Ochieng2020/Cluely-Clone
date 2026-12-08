@@ -1,0 +1,21 @@
+{
+  "name": "rehearsal-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["packages/shared", "packages/assist-mock", "apps/worker", "apps/desktop"],
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace @rehearsal/desktop",
+    "dev:worker": "npm run dev --workspace @rehearsal/worker",
+    "setup:local": "node scripts/setup-local.mjs",
+    "smoke:gemini": "node scripts/smoke-gemini.mjs",
+    "smoke:openai": "node scripts/smoke-openai.mjs",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test --workspaces --if-present",
+    "build": "npm run build --workspace @rehearsal/desktop",
+    "build:worker": "npm run build --workspace @rehearsal/worker",
+    "start": "npm run start --workspace @rehearsal/desktop"
+  }
+}

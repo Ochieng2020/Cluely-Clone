@@ -1,0 +1,23 @@
+{
+  "name": "@rehearsal/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --pool=threads"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "@rehearsal/assist-mock": "0.1.0",
+    "@rehearsal/shared": "0.1.0",
+    "openai": "^7.71.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.171.1"
+  }
+}
